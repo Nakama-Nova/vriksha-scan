@@ -1,5 +1,8 @@
 # Vriksha Studios — scan → CNC pipeline
 
+> 🔎 **Find anything** across Vriksha Studios: [master search page](https://github.com/Nakama-Nova/nakamadesk-backend/blob/main/docs/SEARCH.md)  
+> Search words for this project: 3D scan, photogrammetry, G-code, CNC, carving, relief, workshop PC
+
 Temple relief scan (photogrammetry mesh) → 3-axis G-code. Python 3.10+ (CI runs 3.12, on Linux and Windows).
 
 This repository has two tools:
